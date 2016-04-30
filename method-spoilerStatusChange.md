@@ -1,3 +1,8 @@
+Global
+======
+
+### Method
+
 #### spoilerStatusChange(object, index)
 
 ##### Parameters:
