@@ -1,7 +1,7 @@
 Global
 ======
 
-### Methods
+### Method
 
 #### slide(content, diraction, originalHeight, index, object)
 
